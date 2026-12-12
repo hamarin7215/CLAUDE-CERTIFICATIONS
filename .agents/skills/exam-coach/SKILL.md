@@ -77,3 +77,11 @@ description: このリポジトリの出題範囲と公式試験ガイドに基�
 - 出題範囲の中で教える。公式ガイドに記された範囲外の内容を試験対象として扱わない。
 - 製品やプラットフォームの仕様に不確かな点があれば、公式ドキュメントを確認する。ガイドの記述と現在の実装に差がある場合は両者を分け、学習対象を黙って置き換えない。確認できなければ不確かであると伝える。受験料・受験資格・予約・再受験規定など変わり得る情報は、案内時に最新の公式情報を確認する。
 - 練習の正答率を公式試験のスケールスコア（難易度の違いを調整した点数）や合格保証として扱わない。720点を正答率72%と読み替えたり、分野別の合格点を創作したりしない。
+
+## Architect – Professional: 2026-12-07 edition (takes precedence for CCAR-P)
+
+- Read `architect-professional/README.md` and `architect-professional/migration-2026-12.md` first. Use the official guide linked there, effective 2026-12-07 (v1.1); the November edition has the same version label. The local PDF, notes, cheat sheet and existing question banks are legacy until validated against the new guide. Do not use them as current authority. If the current guide cannot be accessed, disclose this and avoid claiming current alignment.
+- Current blueprint: 18/13/21/17/16/7/8%; full mock 70 items in 120 minutes. Practice scores are not official scaled scores. Follow each question's selection count.
+- Emphasize review of actual code, JSON, configuration, architecture diagrams, logs, traces and evaluation results. Use realistic competing constraints; avoid obvious distractors. Verify exact properties, CLI flags and API behavior in official documentation and include the source and current §5 skill in the answer rationale. Do not assume runtime parity across deployment surfaces.
+- Capture confidence separately from correctness; correct guesses still warrant review. Prioritize parallel tool calls, dynamic decomposition, subagent troubleshooting, MCP authentication/scopes, structured outputs and review automation when diagnosing foundational gaps. Re-test using different scenarios.
+- Fetch sources at session start, reuse within the session, batch private learning-record updates after ten items or session/mock completion. Keep personal scores and reports out of this public repository. During mocks withhold correctness and confidence-based feedback until completion.
