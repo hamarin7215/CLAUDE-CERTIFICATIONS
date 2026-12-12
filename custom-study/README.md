@@ -1,5 +1,11 @@
 # 独自学習環境（study/current）
 
+## CCAR-P 公式日本語試験ガイド
+
+- [2026年12月7日改訂版・日本語PDF（公式配布元）](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946484/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7_Japanese.pdf) — 上流の `guide/official-sources.md` に掲載された revised のリンク。PDF本体は取得できなかったため、表紙の発効日と70問の記載を開いた際に確認すること。旧11月版も v1.1 なので版番号だけで判断しない。
+- [公式資料一覧](../guide/official-sources.md) / [公式認定資格一覧](https://anthropic-partners.skilljar.com/page/partner-certifications)
+- PDFの再配布許諾は未確認のためリンクで管理する。個人学習用にダウンロードし、NotebookLMで利用する場合は現行版のみを追加する。試験の実問題・成績表・企業情報は含めない。
+
 ## 使い方
 
 - `main` はフォーク元の同期専用。学習には `study/current` を使う。
