@@ -1,3 +1,36 @@
+# Claude Certified Architect – Professional (CCAR-P)
+
+## Current study entry point — effective 2026-12-07
+
+Use the [official December 7 exam guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946420/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf) (v1.1, effective December 7, 2026), not the November edition which also uses v1.1. The local exam-guide.pdf and other existing study materials are legacy July 2026 resources until individually reviewed; do not use them as current exam authority.
+
+| Item | Current |
+| --- | --- |
+| Questions | 70 (60 scored, 10 unscored) |
+| Format | Scenario-based multiple choice; follow each item's selection count |
+| Time | 120 minutes |
+| Passing score | 720 scaled (100–1000) |
+| Preparation | Architect Foundations recommended, not required |
+| Fee | USD 175 |
+
+| Domain | Legacy weight | Current weight |
+| --- | ---: | ---: |
+| 1 Solution Design and Architecture | 17% | 18% |
+| 2 Models, Prompting and Context Engineering | 13% | 13% |
+| 3 Integration | 19% | 21% |
+| 4 Evaluation, Testing and Optimization | 16% | 17% |
+| 5 Governance, Safety and Risk Management | 14% | 16% |
+| 6 Stakeholder Communication and Lifecycle Management | 14% | 7% |
+| 7 Developer Productivity and Operational Enablement | 7% | 8% |
+
+Study priorities: deployment surface/runtime trade-offs, orchestrator design, reliable integration, evaluation and safety controls, and review of code/configuration/logs/traces. The current guide §5 defines scope; §6 recommends preparation and §7 contains public sample items. See [migration and study plan](migration-2026-12.md). 
+
+Official [prep path](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional). Verify language availability and registration policies on the certification page before booking.
+
+## Legacy reference (not current exam authority)
+
+The original README is retained below for historical comparison. Its exam facts, section references, weights and language statements must not override the current guide.
+
 # Claude Certified Architect – Professional
 
 The Claude Certified Architect – Professional certification validates that an individual can design, build, and deliver production-grade AI solutions on the Claude platform: selecting models, architectures, and API patterns; applying prompt and context engineering; integrating Claude into enterprise systems; and incorporating evaluation, security, compliance, and governance into designs. Anthropic summarizes the distinction from Foundations this way: Foundations proves an architect can build with Claude, Professional proves they can design and govern Claude solutions at enterprise scale.
