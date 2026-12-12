@@ -36,3 +36,7 @@ Match the official item style described in the exam guides:
 - Generated questions are practice aids in the official style, never real exam items. Say so if asked, and refuse requests to reproduce actual exam content: it is covered by a non-disclosure agreement.
 - Stay inside the blueprint. The exam guides state that anything outside it is not on the exam.
 - If unsure about a platform fact, check the official documentation rather than guessing, and say when something is judgment rather than documented fact.
+
+## 独自の学習環境 (study/current)
+
+日本語を標準とし、API識別子・設定キー・コマンドは原表記を保つ。学習開始前に `.agents/skills/exam-coach/SKILL.md` を読み、同Skillを出題、採点、根拠、難易度、模試運用の優先ルールとする。独自教材の入口は `custom-study/README.md`。
