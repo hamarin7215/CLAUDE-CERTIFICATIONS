@@ -1,19 +1,28 @@
 # Cheat sheet: Architect – Professional
 
-Everything worth holding in your head the hour before the exam, on one page. Facts come from the [official exam guide](exam-guide.pdf); the rules of thumb are the maintainer's, distilled from the official rationales.
+> 出典: [上流教材（MIT）](https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS/blob/834877aa79f0bf4dbd271b0bf39c2cfe5eca321d/architect-professional/cheat-sheet.md)。2026年12月版の上流更新を取り込み。公式ガイドを優先する。
 
-[![Claude Certified Architect – Professional cheat sheet: exam facts, domain weights, and the rules that decide questions](../.github/assets/cheat-sheet-architect-professional.png)](../.github/assets/cheat-sheet-architect-professional.png "View this cheat sheet at full size")
+
+Everything worth holding in your head the hour before the exam, on one page. Facts come from the [official exam guide](exam-guide.pdf "The official exam guide in force, as a PDF"); the rules of thumb are the maintainer's, distilled from the official rationales.
+
+[![Claude Certified Architect – Professional cheat sheet: exam facts, domain weights, and the rules that decide questions](https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS/blob/834877aa79f0bf4dbd271b0bf39c2cfe5eca321d/.github/assets/cheat-sheet-architect-professional.png "The Architect Professional cheat sheet, one printable page")](https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS/blob/834877aa79f0bf4dbd271b0bf39c2cfe5eca321d/.github/assets/cheat-sheet-architect-professional.png "View this cheat sheet at full size")
 
 Save or share the card above; the full sheet follows.
+
+> [!NOTE]
+> **This sheet describes the exam as revised on 7 December 2026**: 70 items,
+> 60 of them scored, scenario-based multiple choice, with the blueprint below.
+> If you studied from the previous one, the comparison is on the
+> [exam page](README.md#what-changed-on-7-december-2026).
 
 ## The exam
 
 | | |
 | --- | --- |
 | Code | CCAR-P |
-| Items | 63, multiple choice and multiple response |
-| Time | 120 minutes, about 2 minutes per item |
-| Pass | 720 of 1,000, scaled |
+| Items | 70 scenario-based multiple choice, 60 scored |
+| Time | 120 minutes, about 103 seconds per item |
+| Pass | 720 on 100 to 1,000, scaled |
 | Fee | 175 USD before partner discount |
 | Valid | 12 months, free renewal assessment |
 | Prerequisite | None. Foundations is not required and does not upgrade into this |
@@ -21,13 +30,13 @@ Save or share the card above; the full sheet follows.
 ## Where the marks are
 
 ```text
-Integration                                19%  ██████████████████
-Solution Design & Architecture             17%  ████████████████
-Evaluation, Testing & Optimization         16%  ███████████████
-Governance, Safety & Risk Management       14%  █████████████
-Stakeholder Communication & Lifecycle      14%  █████████████
-Claude Models, Prompting & Context         13%  ████████████
-Developer Productivity & Enablement         7%  ███████
+Integration                            21%  █████████████████████
+Solution Design and Architecture       18%  ██████████████████
+Evaluation, Testing and Optimization   17%  █████████████████
+Governance, Safety and Risk Mgmt       16%  ████████████████
+Claude Models, Prompting, Context      13%  █████████████
+Developer Productivity, Enablement      8%  ████████
+Stakeholder Comms and Lifecycle         7%  ███████
 ```
 
 Governance and stakeholder communication are 28% combined. Technical candidates lose marks there, not in integration.
@@ -59,11 +68,11 @@ Governance and stakeholder communication are 28% combined. Technical candidates 
 
 ## Working the clock
 
-63 items in 120 minutes, just under two minutes each, and the scenarios are longer than on the Foundations exams.
+70 items in 120 minutes is about 103 seconds each, and the scenarios are longer than on the Foundations exams, so the reading is most of the cost. 60 items are scored and 10 are not, without being marked.
 
-- **First pass, about 75 minutes.** Answer what you know and flag the rest. Design questions with several defensible options are the ones to flag; they reward a second look more than any other type.
-- **Second pass, about 30 minutes.** Work the flags. By then you will have absorbed what this exam considers good architecture, and the previously ambiguous items usually resolve.
-- **Last 15 minutes.** Re-read multiple-response items and confirm selection counts.
+- **First pass, about 72 minutes.** Answer what you know and flag the rest. Design questions with several defensible options are the ones to flag; they reward a second look more than any other type.
+- **Second pass, about 33 minutes.** Work the flags. By then you will have absorbed what this exam considers good architecture, and the previously ambiguous items usually resolve.
+- **Last 15 minutes.** Re-read everything you flagged, and on each one check the item's own instruction about how many responses to select rather than assuming one.
 
 ## Reading a question the way it is written
 
@@ -72,7 +81,7 @@ At this level, most options are defensible and only one is best. Two questions r
 1. **What constraint does the scenario actually state?** Cost, latency, compliance, scale, auditability, or stakeholder trust. The best option addresses that one, not the others.
 2. **Which option would survive a design review?** The exam consistently prefers the choice that removes a risk over the choice that monitors it, and the choice that is measurable over the choice that is merely reasonable.
 
-Expect governance and stakeholder items to feel softer than the technical ones. They are not easier and they are 28% of the paper: answer them with the same rigour, choosing the option that is honest, segmented, and defensible rather than the one that sounds reassuring.
+Expect governance and stakeholder items to feel softer than the technical ones. They are not easier and they are 28% of the paper: answer them with the same rigor, choosing the option that is honest, segmented, and defensible rather than the one that sounds reassuring.
 
 ## The morning of
 
@@ -103,4 +112,4 @@ Skip and return. Long scenarios reward a second reading with fresh eyes far more
 
 ---
 
-Facts last verified against the official sources on 2026-09-13. [Study guide](README.md) · [Notes](notes.md) · [Practice questions](practice-questions.md) · [Mock exam](mock-exam-1.md) · [Repository index](../README.md)
+Facts last verified against the official sources on 2026-12-09. [Study guide](README.md) · [Notes](notes.md) · [Practice questions](practice-questions.md) · [Mock exam](mock-exam-1.md) · [Repository index](../README.md)
