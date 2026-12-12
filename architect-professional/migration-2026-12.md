@@ -5,9 +5,12 @@ Use the [December 7 official guide](https://cc.sj-cdn.net/instructor/6nizmqk8tpz
 
 ## Migration checklist
 - [x] Update Professional README with current blueprint and exam format.
-- [ ] Replace local PDF with verified December edition; retain old PDF under explicit historical name.
-- [ ] Map each current §5 skill to notes and practice questions; record source and status.
-- [ ] Review notes.md, cheat-sheet.md, practice-questions.md and mock-exam-1/2/3.md; mark obsolete items and create new ones.
+- [x] Import upstream December PDF; preserve July and November editions. Binary SHA matched upstream; official source text checked, direct official binary comparison pending.
+- [x] Create 39-skill [objective index](objectives-2026-12.md) mapped to labs.
+- [ ] Map every existing practice item to the current skill and independently verify each answer.
+- [x] Import updated upstream notes, cheat sheet, practice and three short mocks; label question validation pending.
+- [x] Add [hands-on curriculum](hands-on.md), local reliability lab, and [seven-item diagnostic](diagnostic-2026-12.md).
+- [ ] Complete item-by-item review and full mock.
 - [ ] Audit root question-bank.json, flashcards.tsv, guide, README, generated PDFs and command templates for stale Professional facts.
 - [ ] Verify Japanese terminology against an edition explicitly effective December 7; do not assume November translation is current.
 - [ ] Rebuild full practice exam: 70 items, 120 minutes, current domain weights. Independently verify every answer; no score equivalence claims.
